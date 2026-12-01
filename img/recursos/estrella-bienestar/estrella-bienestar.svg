@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 820" role="img" aria-labelledby="t">
+  <title id="t">Estrella del Bienestar: estrella sonriente de cinco destellos numerados</title>
+  <!-- Trazado vectorial de la estrella original (Estrella del Bienestar Educativo, formato Escuela de Invierno EduInclusiva 2026). Ver docs/recursos-educativos.md -->
+  <path d="M452.9 160.5 L504.7 316.7 Q509.0 329.5 522.5 329.5 L679.5 329.8 Q768.0 330.0 698.1 384.3 L566.7 486.2 Q556.0 494.5 560.0 507.4 L609.2 665.5 Q635.5 750.0 564.4 697.3 L435.8 602.0 Q425.0 594.0 414.2 602.0 L285.6 697.3 Q214.5 750.0 240.8 665.5 L290.0 507.4 Q294.0 494.5 283.3 486.2 L151.9 384.3 Q82.0 330.0 170.5 329.8 L327.5 329.5 Q341.0 329.5 345.3 316.7 L397.1 160.5 Q425.0 76.5 452.9 160.5Z" fill="#fff6df" stroke="#23272e" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M324.0 424.5 A44.5 44.5 0 0 1 413.0 424.5 M467.0 424.5 A44.5 44.5 0 0 1 556.0 424.5 M387.0 501.0 A46.5 46.5 0 0 0 480.0 501.0" fill="none" stroke="#23272e" stroke-width="26" stroke-linecap="round"/>
+  <g fill="#c45f09">
+    <circle cx="425" cy="50" r="46"/><circle cx="55" cy="360" r="46"/><circle cx="800" cy="357" r="46"/><circle cx="205" cy="767" r="46"/><circle cx="645" cy="772" r="46"/>
+  </g>
+  <g fill="#fff" font-family="Jost, Arial, sans-serif" font-weight="700" font-size="62" text-anchor="middle" dominant-baseline="central">
+    <text x="425" y="52">1</text><text x="55" y="362">2</text><text x="800" y="359">3</text><text x="205" y="769">4</text><text x="645" y="774">5</text>
+  </g>
+</svg>

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Estrella del Bienestar · Recursos Educativos SIS-BP</title>
+<meta name="description" content="Actividad participativa para reflexionar sobre qué significa estar bien en la escuela.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Roboto+Slab:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/base/reset.css">
+<link rel="stylesheet" href="css/base/tokens.css">
+<link rel="stylesheet" href="css/sitio.css">
+<link rel="stylesheet" href="css/pages/recursos/recursos.css">
+</head>
+<body>
+<header class="sitio-cabecera">
+  <div class="sitio-cabecera__wrap">
+    <a class="sitio-marca" href="index.html"><img src="img/logo_sisbp.png" alt="SIS-BP" width="170" height="54"><span>Recursos Educativos</span></a>
+    <nav class="sitio-nav" aria-label="Recursos">
+      <a href="index.html">Catálogo</a>
+      <a href="estrella-bienestar.html" aria-current="page">Estrella del Bienestar</a>
+      <a href="modelo-ste.html">Modelo STE</a>
+    </nav>
+  </div>
+</header>
+<main class="rec" id="contenido" data-estrella data-modo-inicial="individual">
+  <nav class="rec-crumbs rec-wrap" aria-label="Ruta de navegación">
+    <ol>
+      <li><a href="https://www.sisbp.uta.cl/">Inicio SIS-BP</a></li>
+      <li><a href="index.html">Recursos Educativos</a></li>
+      <li><span aria-current="page">Estrella del Bienestar</span></li>
+    </ol>
+  </nav>
+
+  <header class="rec-hero rec-no-print">
+    <div class="rec-wrap">
+      <span class="rec-eyebrow">Recurso 01 · Actividad participativa</span>
+      <h1 data-texto-individual="Mi Estrella del Bienestar" data-texto-colectiva="Nuestra Estrella del Bienestar">
+        Mi Estrella del Bienestar
+      </h1>
+      <p class="rec-lead" data-modo="individual" >
+        Identifica cinco elementos que, desde tu experiencia, son importantes para estar bien en la
+        escuela. Escribe uno en cada destello de la estrella.
+      </p>
+      <p class="rec-lead" data-modo="colectiva" hidden>
+        Representen en la estrella los cinco elementos que el grupo eligió por consenso, a partir de
+        las reflexiones individuales de cada integrante.
+      </p>
+    </div>
+  </header>
+
+  <div class="rec-wrap rec-section">
+    <div class="rec-no-print">
+      <fieldset class="rec-modo" aria-describedby="modo-ayuda">
+        <legend class="rec-visually-hidden">Modalidad de la actividad</legend>
+        <label class="rec-modo__opt">
+          <input type="radio" name="modo" value="individual" checked>
+          <span>Individual · Mi Estrella</span>
+        </label>
+        <label class="rec-modo__opt">
+          <input type="radio" name="modo" value="colectiva" >
+          <span>Colectiva · Nuestra Estrella</span>
+        </label>
+      </fieldset>
+      <p id="modo-ayuda" class="rec-visually-hidden">
+        Cambiar de modalidad solo cambia los títulos y orientaciones; lo escrito en los destellos se conserva.
+      </p>
+
+      <div class="rec-privacidad" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+        </svg>
+        <p>
+          <strong>Lo que escribas se queda en este navegador.</strong>
+          No se envía a SIS-BP ni a otros servicios y no se guarda: se borra al cerrar o recargar la
+          página. Si quieres conservar tu estrella, imprímela o guárdala como PDF antes de salir.
+        </p>
+      </div>
+    </div>
+
+    <div class="rec-estrella-layout">
+      <aside class="rec-guia rec-no-print" aria-labelledby="guia-titulo">
+        <h2 id="guia-titulo">Para reflexionar</h2>
+        <p class="rec-small rec-muted">Preguntas orientadoras de la actividad. No es necesario responderlas por escrito.</p>
+        <ul class="rec-preguntas">
+          <li>¿Qué es para ti estar bien en la escuela?</li>
+          <li>¿En qué se nota cuando alguien se siente bien en la escuela?</li>
+          <li>¿Cómo podría ser una escuela en que tú te sintieras bien?</li>
+        </ul>
+        <h2>Cómo hacerlo</h2>
+        <ol data-modo="individual" >
+          <li>Lee las preguntas y piensa en tu propia experiencia.</li>
+          <li>Elige cinco elementos que para ti forman parte de estar bien en la escuela.</li>
+          <li>Escribe uno en cada destello. Puedes cambiarlos cuando quieras.</li>
+          <li>Imprime o guarda tu estrella como PDF.</li>
+        </ol>
+        <ol data-modo="colectiva" hidden>
+          <li>Cada integrante comparte los elementos de su estrella individual.</li>
+          <li>Identifiquen los elementos comunes.</li>
+          <li>Elijan por consenso los cinco más relevantes para el grupo.</li>
+          <li>Escriban uno en cada destello e impriman o guarden la estrella del grupo.</li>
+        </ol>
+      </aside>
+
+      <section class="rec-tablero" aria-labelledby="tablero-titulo">
+        <div class="rec-solo-impresion rec-impresion-cabecera">
+          <p data-modo="individual" >Estrella del Bienestar · Modalidad individual</p>
+          <p data-modo="colectiva" hidden>Estrella del Bienestar · Modalidad colectiva</p>
+          <p>Fecha: ______________________</p>
+        </div>
+        <h2 class="rec-tablero__titulo" id="tablero-titulo"
+            data-texto-individual="Mi Estrella del Bienestar" data-texto-colectiva="Nuestra Estrella del Bienestar">
+          Mi Estrella del Bienestar
+        </h2>
+        <p class="rec-solo-impresion rec-impresion-preguntas">
+          ¿Qué es para ti estar bien en la escuela? · ¿En qué se nota cuando alguien se siente bien en la escuela? ·
+          ¿Cómo podría ser una escuela en que tú te sintieras bien?
+        </p>
+
+        <div class="rec-destellos">
+          <div class="rec-estrella">
+            <svg viewBox="0 0 856 820" role="img" aria-labelledby="estrella-desc">
+              <title id="estrella-desc">Estrella sonriente de cinco destellos numerados del 1 al 5</title>
+              <path class="rec-estrella__cuerpo" d="M452.9 160.5 L504.7 316.7 Q509.0 329.5 522.5 329.5 L679.5 329.8 Q768.0 330.0 698.1 384.3 L566.7 486.2 Q556.0 494.5 560.0 507.4 L609.2 665.5 Q635.5 750.0 564.4 697.3 L435.8 602.0 Q425.0 594.0 414.2 602.0 L285.6 697.3 Q214.5 750.0 240.8 665.5 L290.0 507.4 Q294.0 494.5 283.3 486.2 L151.9 384.3 Q82.0 330.0 170.5 329.8 L327.5 329.5 Q341.0 329.5 345.3 316.7 L397.1 160.5 Q425.0 76.5 452.9 160.5Z"/>
+              <path class="rec-estrella__cara" d="M324.0 424.5 A44.5 44.5 0 0 1 413.0 424.5 M467.0 424.5 A44.5 44.5 0 0 1 556.0 424.5 M387.0 501.0 A46.5 46.5 0 0 0 480.0 501.0"/>
+              <g class="rec-punta" data-punta="1"><circle class="rec-punta__halo" cx="425" cy="50" r="70"/><circle class="rec-punta__circulo" cx="425" cy="50" r="46"/><text class="rec-punta__num" x="425" y="52">1</text></g>
+              <g class="rec-punta" data-punta="2"><circle class="rec-punta__halo" cx="55" cy="360" r="70"/><circle class="rec-punta__circulo" cx="55" cy="360" r="46"/><text class="rec-punta__num" x="55" y="362">2</text></g>
+              <g class="rec-punta" data-punta="3"><circle class="rec-punta__halo" cx="800" cy="357" r="70"/><circle class="rec-punta__circulo" cx="800" cy="357" r="46"/><text class="rec-punta__num" x="800" y="359">3</text></g>
+              <g class="rec-punta" data-punta="4"><circle class="rec-punta__halo" cx="205" cy="767" r="70"/><circle class="rec-punta__circulo" cx="205" cy="767" r="46"/><text class="rec-punta__num" x="205" y="769">4</text></g>
+              <g class="rec-punta" data-punta="5"><circle class="rec-punta__halo" cx="645" cy="772" r="70"/><circle class="rec-punta__circulo" cx="645" cy="772" r="46"/><text class="rec-punta__num" x="645" y="774">5</text></g>
+            </svg>
+          </div>
+
+          <div class="rec-destello is-vacia" data-destello="1">
+            <label for="destello-1"><span class="rec-destello__num" aria-hidden="true">1</span>Destello 1</label>
+            <textarea id="destello-1" rows="3" maxlength="160" autocomplete="off" spellcheck="true"
+                      aria-describedby="destello-1-contador"
+                      data-placeholder-individual="Un elemento importante para ti…"
+                      data-placeholder-colectiva="Un elemento acordado por el grupo…"
+                      placeholder="Un elemento importante para ti…"></textarea>
+            <small class="rec-destello__contador" id="destello-1-contador">Hasta 160 caracteres.</small>
+            <p class="rec-destello__salida" aria-hidden="true"></p>
+            <span class="rec-destello__lineas" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="rec-destello is-vacia" data-destello="2">
+            <label for="destello-2"><span class="rec-destello__num" aria-hidden="true">2</span>Destello 2</label>
+            <textarea id="destello-2" rows="3" maxlength="160" autocomplete="off" spellcheck="true"
+                      aria-describedby="destello-2-contador"
+                      data-placeholder-individual="Un elemento importante para ti…"
+                      data-placeholder-colectiva="Un elemento acordado por el grupo…"
+                      placeholder="Un elemento importante para ti…"></textarea>
+            <small class="rec-destello__contador" id="destello-2-contador">Hasta 160 caracteres.</small>
+            <p class="rec-destello__salida" aria-hidden="true"></p>
+            <span class="rec-destello__lineas" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="rec-destello is-vacia" data-destello="3">
+            <label for="destello-3"><span class="rec-destello__num" aria-hidden="true">3</span>Destello 3</label>
+            <textarea id="destello-3" rows="3" maxlength="160" autocomplete="off" spellcheck="true"
+                      aria-describedby="destello-3-contador"
+                      data-placeholder-individual="Un elemento importante para ti…"
+                      data-placeholder-colectiva="Un elemento acordado por el grupo…"
+                      placeholder="Un elemento importante para ti…"></textarea>
+            <small class="rec-destello__contador" id="destello-3-contador">Hasta 160 caracteres.</small>
+            <p class="rec-destello__salida" aria-hidden="true"></p>
+            <span class="rec-destello__lineas" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="rec-destello is-vacia" data-destello="4">
+            <label for="destello-4"><span class="rec-destello__num" aria-hidden="true">4</span>Destello 4</label>
+            <textarea id="destello-4" rows="3" maxlength="160" autocomplete="off" spellcheck="true"
+                      aria-describedby="destello-4-contador"
+                      data-placeholder-individual="Un elemento importante para ti…"
+                      data-placeholder-colectiva="Un elemento acordado por el grupo…"
+                      placeholder="Un elemento importante para ti…"></textarea>
+            <small class="rec-destello__contador" id="destello-4-contador">Hasta 160 caracteres.</small>
+            <p class="rec-destello__salida" aria-hidden="true"></p>
+            <span class="rec-destello__lineas" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="rec-destello is-vacia" data-destello="5">
+            <label for="destello-5"><span class="rec-destello__num" aria-hidden="true">5</span>Destello 5</label>
+            <textarea id="destello-5" rows="3" maxlength="160" autocomplete="off" spellcheck="true"
+                      aria-describedby="destello-5-contador"
+                      data-placeholder-individual="Un elemento importante para ti…"
+                      data-placeholder-colectiva="Un elemento acordado por el grupo…"
+                      placeholder="Un elemento importante para ti…"></textarea>
+            <small class="rec-destello__contador" id="destello-5-contador">Hasta 160 caracteres.</small>
+            <p class="rec-destello__salida" aria-hidden="true"></p>
+            <span class="rec-destello__lineas" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+        </div>
+
+        <div class="rec-estrella-acciones rec-no-print">
+          <p class="rec-small">
+            Para guardar como PDF, elige «Guardar como PDF» en el destino de la ventana de impresión.
+            Si imprimes sin escribir, obtienes una hoja en blanco para trabajar en papel.
+          </p>
+          <div class="rec-actions">
+            <button type="button" class="rec-btn rec-btn--warm" data-accion="imprimir">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="14" width="12" height="7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/></svg>
+              Imprimir o guardar PDF
+            </button>
+            <button type="button" class="rec-btn rec-btn--ghost" data-accion="reiniciar">Reiniciar actividad</button>
+          </div>
+        </div>
+
+        <p class="rec-solo-impresion rec-impresion-pie">
+          Estrella del Bienestar · Línea de investigación Motivación, compromiso y bienestar psicológico
+          en la escuela · Centro EduInclusiva · Recursos Educativos SIS-BP
+        </p>
+      </section>
+    </div>
+
+    <dialog class="rec-dialogo rec-no-print" id="dialogo-reiniciar" aria-labelledby="dialogo-reiniciar-titulo">
+      <h2 id="dialogo-reiniciar-titulo">¿Reiniciar la actividad?</h2>
+      <p>Se borrará lo escrito en los cinco destellos. Esta acción no se puede deshacer.</p>
+      <div class="rec-actions">
+        <button type="button" class="rec-btn rec-btn--ghost" data-dialogo="cancelar">Cancelar</button>
+        <button type="button" class="rec-btn rec-btn--warm" data-dialogo="confirmar">Sí, borrar</button>
+      </div>
+    </dialog>
+
+    <section class="rec-section rec-no-print" aria-labelledby="materiales">
+      <h2 id="materiales">Orientaciones y materiales</h2>
+      <div class="rec-materiales">
+        <article>
+          <h3>Sobre la actividad</h3>
+          <p>
+            La Estrella del Bienestar invita a explorar las nociones que asociamos al «estar bien» en
+            la escuela, usando la metáfora de los destellos de una estrella para pensar en las
+            distintas manifestaciones del bienestar. No es una evaluación: no hay respuestas
+            correctas, puntajes ni categorías.
+          </p>
+        </article>
+        <article>
+          <h3>Mi Estrella · trabajo individual</h3>
+          <p>
+            Cada persona reflexiona a partir de las preguntas orientadoras e identifica cinco
+            elementos clave que, desde su perspectiva, forman parte del bienestar en la escuela.
+          </p>
+        </article>
+        <article>
+          <h3>Nuestra Estrella · trabajo en grupo</h3>
+          <p>
+            En grupos de cinco personas, y a partir de las reflexiones individuales, se identifican
+            los elementos comunes y se eligen por consenso los cinco más relevantes. La estrella
+            colectiva puede construirse en esta página o en un papelógrafo.
+          </p>
+        </article>
+        <article>
+          <h3>Para quien facilita</h3>
+          <ul>
+            <li>Se puede trabajar con estudiantes, docentes, asistentes de la educación, directivos y apoderados.</li>
+            <li>Una sala con sillas que se puedan mover facilita el trabajo en grupo.</li>
+            <li>Para trabajar en papel, imprime una estrella en blanco por persona y usa pliegos de papel kraft y plumones para las estrellas grupales.</li>
+            <li>Al cierre, conversen sobre la importancia de conocer y comprender el bienestar desde uno mismo y desde los grupos en que se participa.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="rec-vinculo">
+        <img class="rec-vinculo__portada" src="img/recursos/modelo-ste/portada.jpg" alt="" width="765" height="990">
+        <div>
+          <p><strong>Recurso relacionado: Modelo STE.</strong>
+            El bienestar educativo es la tercera focalización del Modelo de Soportes para el Bienestar
+            en las Trayectorias Educativas.</p>
+          <p><a href="modelo-ste.html#f3">Ver la focalización 3 del Modelo STE</a></p>
+        </div>
+      </div>
+
+      <p class="rec-small rec-muted">
+        Actividad diseñada por la línea de investigación Motivación, compromiso y bienestar psicológico
+        en la escuela del Centro EduInclusiva para la Escuela de Invierno EduInclusiva 2026.
+        Esta versión digital es una adaptación de la hoja de trabajo original para su uso público.
+      </p>
+      <p><a class="rec-btn rec-btn--ghost" href="index.html">Volver a Recursos Educativos</a></p>
+    </section>
+  </div>
+</main>
+<footer class="sitio-pie">
+  <p>Recursos Educativos SIS-BP · Centro EduInclusiva</p>
+  <p><a href="https://www.eduinclusiva.cl" rel="noopener">www.eduinclusiva.cl</a> · <a href="https://www.sisbp.uta.cl/" rel="noopener">www.sisbp.uta.cl</a></p>
+</footer>
+<script src="js/recursos/estrella-bienestar.js"></script>
+</body>
+</html>

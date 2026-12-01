@@ -1,0 +1,45 @@
+/* Cabecera y pie del sitio estatico de Recursos Educativos (GitHub Pages).
+   El contenido de cada pagina usa css/pages/recursos/recursos.css, igual que en SIS-BP. */
+body { background: #fbf8f3; color: #1f2933; font-family: 'Jost', system-ui, sans-serif; }
+
+.sitio-cabecera { background: #fff; border-bottom: 1px solid #e7dfd3; }
+.sitio-cabecera__wrap {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+.sitio-marca { display: inline-flex; align-items: center; gap: 0.9rem; color: #1f2933; text-decoration: none; }
+.sitio-marca:hover { text-decoration: none; }
+.sitio-marca img { height: 2.9rem; width: auto; }
+.sitio-marca span {
+  padding-left: 0.9rem;
+  border-left: 1px solid #e7dfd3;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: #a8510a;
+}
+.sitio-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.sitio-nav a { color: #4b5563; font-weight: 500; padding: 0.35rem 0; border-bottom: 2px solid transparent; }
+.sitio-nav a:hover { color: #2f6fae; text-decoration: none; }
+.sitio-nav a[aria-current="page"] { color: #2f6fae; border-bottom-color: #2f6fae; }
+.sitio-nav a:focus-visible, .sitio-marca:focus-visible { outline: 3px solid #2f6fae; outline-offset: 3px; border-radius: 4px; }
+
+.sitio-pie { background: #fff; border-top: 1px solid #e7dfd3; padding: 1.5rem 1.25rem; text-align: center; font-size: 0.9rem; color: #4b5563; }
+.sitio-pie p + p { margin-top: 0.35rem; }
+.sitio-pie a { color: #2f6fae; }
+
+@media (max-width: 40rem) {
+  .sitio-marca span { display: none; }
+  .sitio-nav { width: 100%; justify-content: space-between; }
+}
+
+@media print {
+  .sitio-cabecera, .sitio-pie { display: none !important; }
+}

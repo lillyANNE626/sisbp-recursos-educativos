@@ -1,0 +1,6 @@
+/* Reset ultracorto + box-sizing */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.4 'Open Sans',sans-serif;color:var(--text-primary);background:var(--bg-secondary)}
+a{color:var(--nk-blue-two);text-decoration:none}
+a:hover{text-decoration:underline}
